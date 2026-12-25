@@ -9,20 +9,20 @@ title = "powerl3ss@github"
 ignore_loc = []
 
 lines = [
-  ["OS", "Windows"],
+  ["OS", "Windows, Linux"],
   ["Uptime", "{uptime}"],            # âge du compte GitHub, pas le tien
   ["Host", "France"],
   ["Kernel", "Modder, Tool Maker"],
   # ["IDE", "VSCode, Rider"],
   [],
   ["Languages.Programming", "C#, Rust, Luau"],
-  ["Languages.Real", "French, English, Spanish"],
+  ["Languages.Real", "French, English"],
   [],
   ["Hobbies.Modding", "Final Fantasy XIV (Dalamud)"],
   ["Hobbies.GameDev", "S&Box, Roblox Studio"],
   [],
   ["# Projects"],
-  ["Projects.CSharp", "DailyToDo, BetterChat, Pomme, BigBrother"],
+  ["Projects.CSharp", "DailyToDo, BetterChat, Pomme"],
   ["Projects.Rust", "OpenLyra"],
   [],
   ["# Contact"],
