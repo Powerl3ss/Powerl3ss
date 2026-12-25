@@ -1,0 +1,58 @@
+# Tout le contenu de la carte se modifie ici.
+# Chaque ligne : ["Clé", "Valeur"]. [] = ligne vide. ["# Titre"] = titre de section.
+# Valeurs remplies automatiquement : {uptime} {repos} {contributed} {stars} {commits} {followers}
+
+login = "Powerl3ss"
+title = "powerl3ss@github"
+
+# Dépôts à ne pas compter dans les lignes de code (code généré, copié, etc.)
+ignore_loc = []
+
+lines = [
+  ["OS", "Windows"],
+  ["Uptime", "{uptime}"],            # âge du compte GitHub, pas le tien
+  ["Host", "France"],
+  ["Kernel", "Modder, Tool Maker"],
+  # ["IDE", "VSCode, Rider"],
+  [],
+  ["Languages.Programming", "C#, Rust, Luau"],
+  ["Languages.Real", "French, English, Spanish"],
+  [],
+  ["Hobbies.Modding", "Final Fantasy XIV (Dalamud)"],
+  ["Hobbies.GameDev", "S&Box, Roblox Studio"],
+  [],
+  ["# Projects"],
+  ["Projects.CSharp", "DailyToDo, BetterChat, Pomme, BigBrother"],
+  ["Projects.Rust", "OpenLyra"],
+  [],
+  ["# Contact"],
+  ["GitHub", "Powerl3ss"],
+  # ["Discord", "ton_pseudo"],
+  [],
+  ["# GitHub Stats"],
+  ["Repos", "{repos} {Contributed: {contributed}}", "Stars", "{stars}"],
+  ["Commits", "{commits}", "Followers", "{followers}"],
+  ["@loc"],                          # lignes de code, ajouts et suppressions
+]
+
+[dark]
+bg = "#161b22"
+text = "#c9d1d9"
+key = "#ffa657"
+value = "#a5d6ff"
+dots = "#484f58"
+add = "#3fb950"
+del = "#f85149"
+ink = "#f0f6fc"        # le portrait
+accent = "#58a6ff"     # le bandeau sur les yeux
+
+[light]
+bg = "#f6f8fa"
+text = "#24292f"
+key = "#953800"
+value = "#0a3069"
+dots = "#afb8c1"
+add = "#1a7f37"
+del = "#cf222e"
+ink = "#1f2328"
+accent = "#0969da"
