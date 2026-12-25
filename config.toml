@@ -27,7 +27,7 @@ lines = [
   [],
   ["# Contact"],
   ["GitHub", "Powerl3ss"],
-  # ["Discord", "ton_pseudo"],
+  ["Discord", "powerl3ss"],
   [],
   ["# GitHub Stats"],
   ["Repos", "{repos} {Contributed: {contributed}}", "Stars", "{stars}"],
