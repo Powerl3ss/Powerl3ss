@@ -15,7 +15,7 @@ lines = [
   ["Kernel", "Modder, Tool Maker"],
   # ["IDE", "VSCode, Rider"],
   [],
-  ["Languages.Programming", "C#, Rust, Luau"],
+  ["Languages.Programming", "C#, Rust"],
   ["Languages.Real", "French, English"],
   [],
   ["Hobbies.Modding", "Final Fantasy XIV (Dalamud)"],
