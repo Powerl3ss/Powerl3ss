@@ -13,8 +13,9 @@ from itertools import groupby
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-CW, LH = 9.0, 20          # largeur d'un caractère, hauteur d'une ligne
-PAD, ART, GAP, INFO = 24, 42, 3, 62   # marges (px), puis largeurs en caractères
+CW, LH = 9.0, 28          # largeur d'un caractère, hauteur d'une ligne
+PAD, ART, GAP, INFO = 24, 50, 3, 56   # marges (px), puis largeurs en caractères
+ART_PAD = 12              # marge au-dessus et en dessous du dessin (px)
 
 
 # ---------- Statistiques ----------
@@ -127,7 +128,7 @@ def portrait(theme, height):
     chars = (ROOT / "art" / f"{theme}.txt").read_text(encoding="utf-8").splitlines()
     tones = (ROOT / "art" / f"{theme}.tones.txt").read_text(encoding="utf-8").splitlines()
     cols = max(map(len, chars))
-    cw = min(ART * CW / cols, (height - 2 * PAD) / len(chars) / 2)
+    cw = min(ART * CW / cols, (height - 2 * ART_PAD) / len(chars) / 2)
     x0, y0 = PAD + (ART * CW - cols * cw) / 2, (height - len(chars) * cw * 2) / 2
     out = [f'<style>.art text{{font-size:{cw / 0.6:.2f}px}}</style><g class="art">']
     for i, (line, tone) in enumerate(zip(chars, tones)):
@@ -183,7 +184,7 @@ def render(cfg, stats, theme):
             card.put(c + 4 + len(plus), row, minus, "m")
             card.put(right - 1, row, ")", "t")
         elif len(line) == 4:                 # deux champs sur la même ligne
-            half = 36
+            half = 33
             field(card, x, row, half, line[0], fill(line[1]))
             card.put(x + half + 1, row, "|", "t")
             field(card, x + half + 3, row, width - half - 3, line[2], fill(line[3]))
