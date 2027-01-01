@@ -98,9 +98,21 @@ return vec;
 <p align="center">Modder and tool maker, based in 🇫🇷.</p>
 
 <p align="center">
-<b>Languages</b>: C#, Rust<br>
 <b>Modding</b>: Final Fantasy XIV (Dalamud)<br>
 <b>Game dev</b>: S&amp;Box, Roblox Studio
+</p>
+
+<h2 align="center">Tech Stack</h2>
+
+<p align="center">
+<img src="icons/csharp.svg" alt="C#" title="C#" width="48" height="48">
+<img src="icons/rust.svg" alt="Rust" title="Rust" width="48" height="48">
+<img src="icons/dotnet.svg" alt=".NET" title=".NET" width="48" height="48">
+<img src="icons/roblox-studio.svg" alt="Roblox Studio" title="Roblox Studio" width="48" height="48">
+<img src="icons/git.svg" alt="Git" title="Git" width="48" height="48">
+<img src="icons/github.svg" alt="GitHub" title="GitHub" width="48" height="48">
+<img src="icons/windows.svg" alt="Windows" title="Windows" width="48" height="48">
+<img src="icons/linux.svg" alt="Linux" title="Linux" width="48" height="48">
 </p>
 
 <h2 align="center">Projects</h2>
