@@ -107,7 +107,7 @@ return vec;
 
 <p align="center">
 <a href="https://github.com/Powerl3ss/DailyToDo">DailyToDo</a> ·
-<a href="https://github.com/Powerl3ss/BetterChat">BetterChat</a> ·
+<a href="https://github.com/Powerl3ss/BetterChat">BetterChat</a>
 </p>
 
 <h2 align="center">Contact</h2>
