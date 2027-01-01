@@ -93,15 +93,6 @@ return vec;
 </pre>
 </sub></div>
 
-<h2 align="center">About me</h2>
-
-<p align="center">Modder and tool maker, based in 🇫🇷.</p>
-
-<p align="center">
-<b>Modding</b>: Final Fantasy XIV (Dalamud)<br>
-<b>Game dev</b>: S&amp;Box, Roblox Studio
-</p>
-
 <h2 align="center">Languages &amp; Tools</h2>
 
 <p align="center">
