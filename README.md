@@ -95,7 +95,7 @@ return vec;
 
 <h2 align="center">About me</h2>
 
-<p align="center">Modder and tool maker, based in France.</p>
+<p align="center">Modder and tool maker, based in 🇫🇷.</p>
 
 <p align="center">
 <b>Languages</b>: C#, Rust<br>
@@ -108,7 +108,6 @@ return vec;
 <p align="center">
 <a href="https://github.com/Powerl3ss/DailyToDo">DailyToDo</a> ·
 <a href="https://github.com/Powerl3ss/BetterChat">BetterChat</a> ·
-<a href="https://github.com/Powerl3ss/Pomme">Pomme</a>
 </p>
 
 <h2 align="center">Contact</h2>
