@@ -102,7 +102,7 @@ return vec;
 <b>Game dev</b>: S&amp;Box, Roblox Studio
 </p>
 
-<h2 align="center">Tech Stack</h2>
+<h2 align="center">Languages &amp; Tools</h2>
 
 <p align="center">
 <img src="icons/terminal.svg" alt="Terminal" title="Terminal" width="48" height="48">
