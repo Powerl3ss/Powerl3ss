@@ -116,14 +116,3 @@ return vec;
 <img src="icons/windows.svg" alt="Windows" title="Windows" width="48" height="48">
 <img src="icons/linux.svg" alt="Linux" title="Linux" width="48" height="48">
 </p>
-
-<h2 align="center">Projects</h2>
-
-<p align="center">
-<a href="https://github.com/Powerl3ss/DailyToDo">DailyToDo</a> ·
-<a href="https://github.com/Powerl3ss/BetterChat">BetterChat</a>
-</p>
-
-<h2 align="center">Contact</h2>
-
-<p align="center">Discord: <code>powerl3ss</code></p>
