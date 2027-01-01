@@ -92,3 +92,25 @@ ptr ^= 0x87; seed ^= 0x77;
 return vec;                                                                                                                                                       
 </pre>
 </sub></div>
+
+<h2 align="center">About me</h2>
+
+<p align="center">Modder and tool maker, based in France.</p>
+
+<p align="center">
+<b>Languages</b>: C#, Rust<br>
+<b>Modding</b>: Final Fantasy XIV (Dalamud)<br>
+<b>Game dev</b>: S&amp;Box, Roblox Studio
+</p>
+
+<h2 align="center">Projects</h2>
+
+<p align="center">
+<a href="https://github.com/Powerl3ss/DailyToDo">DailyToDo</a> ·
+<a href="https://github.com/Powerl3ss/BetterChat">BetterChat</a> ·
+<a href="https://github.com/Powerl3ss/Pomme">Pomme</a>
+</p>
+
+<h2 align="center">Contact</h2>
+
+<p align="center">Discord: <code>powerl3ss</code></p>
