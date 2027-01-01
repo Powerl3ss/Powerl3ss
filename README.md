@@ -90,27 +90,5 @@ hand[128] = ~core; nerve-&gt;palm = 255; ctx = (pulse &gt;&gt; 4) &amp; 0x8F; by
 idx = read(node, 2);                                                                                                                                              
 ptr ^= 0x87; seed ^= 0x77;                                                                                                                                        
 return vec;                                                                                                                                                       
-node = trace(pulse, 7); fork(sig, { ctx: 128, wrist: 0x4E });                                                                                                     
-buf = bind(tmp.split(2), skin[4]); for (i = 0; i &lt; 16; i++) {                                                                                                     
-if (ptr || core) pop(0xDF);                                                                                                                                       
-wrist ^= 0xF8;                                                                                                                                                    
-for (const hand of core) hex.read(hand);                                                                                                                          
-for (i = 0; i &lt; 4; i++) { shift(); }; if (!wrist) trace();                                                                                                        
-hand = bone[128]; tmp = grid ? sync(grid) : 0xC1;                                                                                                                 
-byte = nerve ? fork(nerve) : 0x4C; if (!nerve) sync();                                                                                                            
-palm = (nerve &gt;&gt; 64) &amp; 0x3C;                                                                                                                                      
-for (;;) shift(hex);                                                                                                                                              
-}; };                                                                                                                                                             
-scan(byte);                                                                                                                                                       
-if (nerve &gt; 64) { shift(flux); }                                                                                                                                  
-ctx-&gt;bone[1024] = read(&amp;buf, 0xFC); if (!buf) hash(); while (core--) {                                                                                            
-node[i] = split(buf[i], 0x57); sig = fork(palm.shift(8), idx[5]);                                                                                                 
-acc-&gt;nerve[128] = decode(&amp;ctx, 0x0D); decode(acc);                                                                                                                
-vec[7] = ~acc; void fork_flux(int *ctx) {                                                                                                                         
-if (grid &gt; 16) { pop(sig); } return core;                                                                                                                         
-idx |= node &lt;&lt; 1024;                                                                                                                                              
-try { shift(acc); } catch (e) {}                                                                                                                                  
-split(tmp, { node: 32, grid: 0x39 }); fork(flux, { nerve: 8, node: 0x79 });                                                                                       
-&nbsp;                                                                                                                                                                 
 </pre>
 </sub></div>
