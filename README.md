@@ -108,6 +108,8 @@ return vec;
 <img src="icons/csharp.svg" alt="C#" title="C#" width="48" height="48">
 <img src="icons/rust.svg" alt="Rust" title="Rust" width="48" height="48">
 <img src="icons/dotnet.svg" alt=".NET" title=".NET" width="48" height="48">
+<img src="icons/terminal.svg" alt="Terminal" title="Terminal" width="48" height="48">
+<img src="icons/claude.svg" alt="Claude" title="Claude" width="48" height="48">
 <img src="icons/roblox-studio.svg" alt="Roblox Studio" title="Roblox Studio" width="48" height="48">
 <img src="icons/git.svg" alt="Git" title="Git" width="48" height="48">
 <img src="icons/github.svg" alt="GitHub" title="GitHub" width="48" height="48">
