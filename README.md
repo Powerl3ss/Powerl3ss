@@ -1,6 +1,1 @@
-<a href="https://github.com/Powerl3ss?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-    <img alt="Powerl3ss: profile card in terminal style" src="light.svg" width="100%">
-  </picture>
-</a>
+<img alt="ASCII drawing: a hand reaching across a shoulder, next to a column of code" src="drawing.png" width="100%">
